@@ -1,0 +1,71 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code / Editor local workspace settings
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Üretim imzalama anahtarları ve hassas yapılandırmalar (ASLA versiyon kontrolüne eklenmez)
+/android/key.properties
+**/key.properties
+**/local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.mobileprovision
+
+# Ortam değişkenleri ve üçüncü taraf servis yapılandırmaları
+.env
+.env.*
+*.env
+!*.example
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Derleyici oturumları ve işletim sistemi meta dosyaları
+**/.kotlin/
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
